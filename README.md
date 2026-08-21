@@ -11,8 +11,6 @@ I'm a passionate **Egyptian developer** and high school student with an unconven
 
 My mission? To **seek glory in the world of programming and development** while maintaining a balance between my high school diploma and nurturing my passion for tech. I'm driven by curiosity, creativity, and the belief that great things can be built with determination and resourcefulness.
 
-> *"Seeking admission to prestigious colleges (Medicine or Computer Science) with a portfolio that proves my commitment to excellence."*
-
 ---
 
 ## 💻 Technical Arsenal
@@ -40,7 +38,7 @@ My mission? To **seek glory in the world of programming and development** while 
 ## 🎯 What I'm Working On
 
 Currently focused on:
-- ✅ Completing my **high school diploma** (final push!)
+- ✅ College admission procedures
 - 🚀 Building portfolio projects to showcase on GitHub
 - 🤖 Creating Telegram bots and automation tools
 - 📱 Developing Android applications
@@ -64,7 +62,7 @@ My current learning trajectory:
 
 ## 🔥 Featured Projects
 
-*Projects coming soon after exams!* Once my high school commitments are complete, I'll be showcasing:
+I'll be showcasing:
 - Telegram bot projects
 - Android applications
 - Full-stack web applications
@@ -98,22 +96,7 @@ I'm always excited to collaborate, discuss tech, or work on interesting projects
 | 🌐 **Portfolio** | [andro.dev.tc](https://andro.dev.tc) |
 | 💼 **GitHub** | [@DevAndro-eg](https://github.com/DevAndro-eg) |
 
----
-
-## 🎓 My Journey
-
-```
-2013 → Started with HTML & CSS (Age 13)
-  ↓
-2013-2024 → Expanded to JavaScript, Python, PHP
-  ↓
-2024-2025 → Building full-stack applications & bots
-  ↓
-2025 → High school diploma pursuit + College prep
-  ↓
-Future → Prestigious college (Medicine or CS) + Pro developer
-```
-
+د
 ---
 
 ## 💡 Philosophy
